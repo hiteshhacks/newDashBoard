@@ -1,0 +1,4 @@
+@import "tailwindcss";
+@source '../**/*.{js,ts,jsx,tsx}';
+
+/* removed tw-animate-css import which causes browser build error */
